@@ -1,118 +1,298 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Veeresh Bhankapure, an entry-level Data Analyst skilled in SQL, Python, Excel and Power BI.">
   <title>Veeresh Bhankapure | Data Analyst Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Portfolio of Veeresh Bhankapure, MCA graduate and entry-level Data Analyst skilled in SQL, Python, Excel and Power BI. Open to Data Analyst, Software Developer and IT Support roles in Bengaluru and across India.">
+  <meta name="theme-color" content="#020617">
+  <meta property="og:title" content="Veeresh Bhankapure | Data Analyst Portfolio">
+  <meta property="og:description" content="MCA graduate (2025) | SQL · Python · Power BI · Excel | Bengaluru, India">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://veeresh-sb.github.io/portfolio/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%2338bdf8' text-anchor='middle'%3EVB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <style>
-    .initials { display:flex; align-items:center; justify-content:center; width:100%; height:100%; border-radius:50%; background:linear-gradient(135deg,#0f172a,#164e63); color:#38bdf8; font:700 3rem Poppins,sans-serif; border:3px solid var(--background); }
-    .project-content { height:100%; }
-    .project-card { overflow:hidden; }
-    .contact-info a { color:var(--muted); text-decoration:none; }
-    .contact-info a:hover { color:var(--accent); }
-    .pub-card { padding:1.5rem; }
-    .skill-category h3 { margin-top:.8rem; }
-    .about-copy p, .pub-card p { color:var(--muted); margin-top:.7rem; }
-    .small-note { color:var(--muted); font-size:.9rem; }
-    @media(max-width:768px){ .glass-nav{position:sticky;top:0}.hero{min-height:auto;padding-top:65px}.nav-links{gap:.7rem}.nav-links a{font-size:.85rem} }
-  </style>
 </head>
 <body>
-  <nav class="glass-nav">
-    <a class="logo" href="#home" style="text-decoration:none;color:var(--text)">Veeresh<span>.portfolio</span></a>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#publication">Publication</a></li><li><a href="#contact" class="btn-primary-small">Contact</a></li>
-    </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a class="logo" href="#home">Veeresh<span>.portfolio</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </div>
   </nav>
 
-  <header id="home" class="hero">
-    <div class="hero-bg-grid"></div>
-    <div class="hero-content">
-      <div class="profile-img-container"><div class="initials" aria-label="VB initials">VB</div></div>
-      <p class="highlight" style="font-weight:600;letter-spacing:2px;text-transform:uppercase">MCA Graduate · Bengaluru, India</p>
-      <h1>Hi, I'm <span class="highlight">Veeresh Bhankapure</span></h1>
-      <h2 class="typed-text-container">Aspiring <span id="typed-roles">Data Analyst</span></h2>
-      <p class="tagline">I use data analysis, SQL, Python, Excel and Power BI to clean data, explore patterns, and communicate useful insights for better business decisions.</p>
-      <div class="hero-buttons"><a href="#projects" class="btn btn-primary">View Projects</a><a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">Download Resume</a></div>
-      <div class="social-links mt-4">
-        <a href="https://github.com/Veeresh-SB" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/veeresh-bhankapure/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-        <a href="mailto:veereshveereshsb564@gmail.com" title="Email" aria-label="Email"><i class="fas fa-envelope"></i></a>
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <header id="home" class="hero">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text hero-in">
+          <p class="eyebrow"><span class="status-dot"></span> Open to work · Bengaluru, India</p>
+          <h1>Hi, I'm <span class="gradient-text">Veeresh Bhankapure</span></h1>
+          <h2 class="typed-line">Aspiring <span id="typed-roles">Data Analyst</span><span class="caret" aria-hidden="true">|</span></h2>
+          <p class="tagline">MCA graduate (2025) who uses <strong>SQL, Python, Excel and Power BI</strong> to clean data, explore patterns and turn them into clear insights for better business decisions.</p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary"><i class="fas fa-chart-column"></i> View Projects</a>
+            <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-outline"><i class="fas fa-file-arrow-down"></i> Download Resume</a>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/Veeresh-SB" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/veeresh-bhankapure/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            <a href="mailto:veereshveereshsb564@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="hero-card hero-in hero-in-2">
+          <div class="profile-img-container">
+            <!-- To use your photo: add images/profile.jpg and it will replace the initials automatically -->
+            <img class="profile-img" src="images/profile.jpg" alt="Veeresh Bhankapure" onerror="this.remove()">
+            <div class="initials">VB</div>
+          </div>
+          <ul class="quick-facts">
+            <li><i class="fas fa-graduation-cap"></i><div><strong>MCA, 2025</strong><span>New Horizon College of Engineering</span></div></li>
+            <li><i class="fas fa-briefcase"></i><div><strong>Full Stack Development Intern</strong><span>Dotch Endeavors · 2025</span></div></li>
+            <li><i class="fas fa-microphone"></i><div><strong>Research presented</strong><span>ICOECA 2025, RVCE</span></div></li>
+          </ul>
+        </div>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About"><i class="fas fa-chevron-down"></i></a>
+    </header>
+
+    <!-- ===== About ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal"><span class="section-kicker">01</span><h2>About Me</h2></div>
+        <div class="about-grid">
+          <div class="card reveal about-copy">
+            <p>I am an MCA graduate from New Horizon College of Engineering, Bengaluru, looking for entry-level opportunities as a <strong>Data Analyst</strong>, <strong>Software Developer</strong> or <strong>IT Support Engineer</strong>.</p>
+            <p>I have hands-on experience with Python, SQL and Power BI, and I am familiar with data cleaning, exploratory data analysis (EDA), database querying, data validation and dashboard creation.</p>
+            <p>During my full stack development internship, I built PHP and MySQL features for a leave tracking system, which taught me how real applications store and use data.</p>
+            <div class="tags mt"><span class="tag">Data Analysis</span><span class="tag">SQL Queries</span><span class="tag">Data Cleaning</span><span class="tag">Dashboards</span><span class="tag">Web Development</span></div>
+          </div>
+          <div class="card reveal looking-for">
+            <h3><i class="fas fa-bullseye"></i> Roles I'm looking for</h3>
+            <ul class="role-list">
+              <li>Data Analyst / MIS Executive</li>
+              <li>Junior Software Developer</li>
+              <li>IT Support / Technical Support Engineer</li>
+              <li>Service Desk / Application Support</li>
+            </ul>
+            <p class="small-note"><i class="fas fa-location-dot"></i> Bengaluru and other locations in India</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal"><span class="section-kicker">02</span><h2>Technical Skills</h2></div>
+        <div class="skills-grid">
+          <div class="card skill-card reveal"><div class="skill-icon"><i class="fas fa-chart-line"></i></div><h3>Data Analysis</h3><div class="tags"><span class="tag">Data Cleaning</span><span class="tag">EDA</span><span class="tag">Data Validation</span><span class="tag">Data Management</span></div></div>
+          <div class="card skill-card reveal"><div class="skill-icon"><i class="fas fa-code"></i></div><h3>Programming &amp; Querying</h3><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">Java</span><span class="tag">JDBC</span></div></div>
+          <div class="card skill-card reveal"><div class="skill-icon"><i class="fas fa-chart-pie"></i></div><h3>Reporting &amp; Visualization</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">MS Excel</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span></div></div>
+          <div class="card skill-card reveal"><div class="skill-icon"><i class="fas fa-globe"></i></div><h3>Web Development</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span></div></div>
+          <div class="card skill-card reveal"><div class="skill-icon"><i class="fas fa-database"></i></div><h3>Databases &amp; Tools</h3><div class="tags"><span class="tag">MongoDB</span><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Jupyter Notebook</span></div></div>
+          <div class="card skill-card reveal"><div class="skill-icon"><i class="fas fa-screwdriver-wrench"></i></div><h3>IT &amp; Practices</h3><div class="tags"><span class="tag">Windows</span><span class="tag">Basic IT Troubleshooting</span><span class="tag">SDLC</span><span class="tag">Agile &amp; Waterfall</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal"><span class="section-kicker">03</span><h2>Internship Experience</h2></div>
+        <div class="timeline">
+          <article class="card timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="exp-head">
+              <div>
+                <h3 class="exp-role">Full Stack Development Intern</h3>
+                <p class="exp-company">Dotch Endeavors Pvt. Ltd.</p>
+              </div>
+              <span class="exp-date"><i class="far fa-calendar"></i> Apr 2025 – Jul 2025</span>
+            </div>
+            <p class="exp-project"><i class="fas fa-folder-open"></i> Project: Flexi Leave – Smart Leave Tracking System</p>
+            <ul class="exp-details">
+              <li>Developed UI screens for employee dashboards, leave applications, leave history, admin dashboards and master data management.</li>
+              <li>Built PHP and MySQL functionality for authentication, leave requests, approvals, leave balance tracking and employee administration.</li>
+              <li>Worked on SQL query optimization, streamlined workflows and responsive user interfaces.</li>
+            </ul>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal"><span class="section-kicker">04</span><h2>Featured Projects</h2></div>
+        <div class="filters reveal" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="data" role="tab" aria-selected="false">Data Analytics</button>
+          <button class="filter-btn" data-filter="dev" role="tab" aria-selected="false">Software Development</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project: Superstore EDA -->
+          <article class="card project-card reveal" data-category="data">
+            <div class="project-media">
+              <img src="images/superstore-subcategory-profit.png" alt="Bar chart of total profit by sub-category: Copiers highest, Tables the biggest loss" loading="lazy">
+              <span class="media-badge">Python EDA</span>
+            </div>
+            <div class="project-content">
+              <h3>Superstore Sales &amp; Profit Analysis</h3>
+              <div class="tags small"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Jupyter</span></div>
+              <p>Exploratory analysis of <strong>9,994</strong> retail orders to compare sales and profit by category, region, sub-category and discount level.</p>
+              <ul class="findings">
+                <li><i class="fas fa-arrow-trend-down"></i> Average profit turns negative at discounts of 30% and above.</li>
+                <li><i class="fas fa-triangle-exclamation"></i> Tables lose the most money (−17,725) despite high sales.</li>
+                <li><i class="fas fa-trophy"></i> Technology and the West region bring the highest profit.</li>
+              </ul>
+              <div class="project-actions">
+                <button class="btn btn-small btn-outline" data-gallery="superstore"><i class="fas fa-images"></i> Screenshots</button>
+                <a class="btn btn-small btn-primary" href="https://github.com/Veeresh-SB/superstore-sales-eda" target="_blank" rel="noopener"><i class="fab fa-github"></i> View Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project: Flexi Leave -->
+          <article class="card project-card reveal" data-category="dev">
+            <div class="project-media media-fallback grad-blue">
+              <!-- Add a screenshot as images/flexi-leave.png and it will appear here automatically -->
+              <img src="images/flexi-leave.png" alt="Flexi Leave dashboard screenshot" loading="lazy" onerror="this.remove()">
+              <i class="fas fa-calendar-check fallback-icon" aria-hidden="true"></i>
+              <span class="media-badge">Internship</span>
+            </div>
+            <div class="project-content">
+              <h3>Flexi Leave – Smart Leave Tracking System</h3>
+              <div class="tags small"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span></div>
+              <p><strong>Overview:</strong> Employee leave management system with employee and admin dashboards, leave requests, approvals, leave history and balance tracking.</p>
+              <p><strong>My contribution:</strong> Built UI screens and backend functionality, and worked on SQL query optimization and responsive workflows.</p>
+            </div>
+          </article>
+
+          <!-- Project: Customer Inquiry -->
+          <article class="card project-card reveal" data-category="dev">
+            <div class="project-media media-fallback grad-green">
+              <!-- Add a screenshot as images/customer-inquiry.png and it will appear here automatically -->
+              <img src="images/customer-inquiry.png" alt="Customer Inquiry Handling screenshot" loading="lazy" onerror="this.remove()">
+              <i class="fas fa-headset fallback-icon" aria-hidden="true"></i>
+              <span class="media-badge">Java Desktop App</span>
+            </div>
+            <div class="project-content">
+              <h3>SOP – Customer Inquiry Handling</h3>
+              <div class="tags small"><span class="tag">Java</span><span class="tag">Java Swing</span><span class="tag">JDBC</span><span class="tag">MySQL</span></div>
+              <p><strong>Overview:</strong> Customer inquiry management system with registration, login, inquiry submission, department assignment and inquiry status tracking.</p>
+              <p><strong>Implementation:</strong> Designed the database schema, integrated JDBC for CRUD operations, and built admin and department panels for Pending, In-Progress and Completed statuses.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Live GitHub repositories (existing feature, kept) ===== -->
+    <section id="github" class="section">
+      <div class="container">
+        <div class="section-header reveal"><span class="section-kicker">05</span><h2>Latest on GitHub</h2><p class="subtitle">Loaded live from my public repositories</p></div>
+        <div id="github-repos" class="github-grid">
+          <div class="card repo-skeleton"></div><div class="card repo-skeleton"></div><div class="card repo-skeleton"></div>
+        </div>
+        <p class="small-note center mt">See everything at <a class="link" href="https://github.com/Veeresh-SB" target="_blank" rel="noopener">github.com/Veeresh-SB</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Education, Research & Certification ===== -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal"><span class="section-kicker">06</span><h2>Education &amp; Research</h2></div>
+        <div class="edu-grid">
+          <div class="card edu-card reveal">
+            <div class="edu-icon"><i class="fas fa-user-graduate"></i></div>
+            <div><h3>Master of Computer Applications (MCA)</h3><p>New Horizon College of Engineering, Bengaluru</p><p class="meta">2023 – 2025 · CGPA 7.14</p></div>
+          </div>
+          <div class="card edu-card reveal">
+            <div class="edu-icon"><i class="fas fa-school"></i></div>
+            <div><h3>BSc – Computer Science</h3><p>Rani Chennamma University, Belagavi</p></div>
+          </div>
+          <div class="card edu-card reveal" id="publication">
+            <div class="edu-icon"><i class="fas fa-book-open"></i></div>
+            <div><h3>AI-Driven Predictive Auto-Scaling for Efficient Microservices Deployment in Cloud Data Centers using LSTM and Kubernetes HPA</h3><p>Presented at the 5th International Conference on Expert Clouds and Applications (ICOECA 2025), RVCE.</p></div>
+          </div>
+          <div class="card edu-card reveal">
+            <div class="edu-icon"><i class="fas fa-certificate"></i></div>
+            <div><h3>The Joy of Computing Using Python</h3><p>NPTEL certification</p><div class="tags small"><span class="tag">Python</span><span class="tag">Programming Fundamentals</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="card contact-card reveal">
+          <h2>Let's Connect</h2>
+          <p class="subtitle">I'm looking for entry-level Data Analyst, Software Developer and IT Support opportunities. Feel free to reach out.</p>
+          <div class="contact-grid">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <a href="mailto:veereshveereshsb564@gmail.com">veereshveereshsb564@gmail.com</a>
+              <button class="copy-btn" data-copy="veereshveereshsb564@gmail.com" aria-label="Copy email address"><i class="far fa-copy"></i></button>
+            </div>
+            <div class="contact-item"><i class="fas fa-phone"></i><a href="tel:+919108725877">+91 9108725877</a></div>
+            <div class="contact-item"><i class="fab fa-linkedin"></i><a href="https://www.linkedin.com/in/veeresh-bhankapure/" target="_blank" rel="noopener">linkedin.com/in/veeresh-bhankapure</a></div>
+            <div class="contact-item"><i class="fas fa-location-dot"></i><span>Bengaluru, Karnataka, India</span></div>
+          </div>
+          <div class="hero-buttons center">
+            <a href="mailto:veereshveereshsb564@gmail.com" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send an Email</a>
+            <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-outline"><i class="fas fa-file-arrow-down"></i> Download Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Veeresh Bhankapure · Built with HTML, CSS and JavaScript</p>
+      <div class="social-links small">
+        <a href="https://github.com/Veeresh-SB" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/veeresh-bhankapure/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:veereshveereshsb564@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
       </div>
     </div>
-  </header>
+  </footer>
 
-  <section id="about" class="container">
-    <div class="section-header"><h2>About Me</h2><div class="underline"></div></div>
-    <div class="about-grid">
-      <div class="glass-card p-6 about-copy"><h3>Professional Summary</h3>
-        <p>Entry-level MCA graduate with hands-on experience in Python, SQL and Power BI. Familiar with data cleaning, exploratory data analysis (EDA), database querying, data validation and dashboard creation. Seeking a Data Analyst role where I can support data-driven decisions and keep developing my analytical skills.</p>
-        <div class="current-focus mt-4"><h4>Areas of Focus</h4><div class="tags"><span class="tag">Data Analysis</span><span class="tag">SQL Queries</span><span class="tag">Data Cleaning</span><span class="tag">Dashboards</span></div></div>
-      </div>
-      <div class="timeline glass-card p-6"><h3>Education & Learning</h3>
-        <div class="timeline-item active"><div class="timeline-dot"></div><h4>Master of Computer Applications (MCA)</h4><p class="small-note">New Horizon College of Engineering, Bengaluru · 2023–2025</p><p class="small-note">CGPA: 7.14</p></div>
-        <div class="timeline-item"><div class="timeline-dot"></div><h4>NPTEL Certification</h4><p class="small-note">The Joy of Computing Using Python</p></div>
-        <div class="timeline-item"><div class="timeline-dot"></div><h4>Continuous Learning</h4><p class="small-note">Python, SQL, Excel, Power BI and data visualization</p></div>
-      </div>
-    </div>
-  </section>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <section id="experience" class="container">
-    <div class="section-header"><h2>Professional Experience</h2><div class="underline"></div><p class="subtitle">Internship experience</p></div>
-    <div class="experience-wrapper glass-card"><div class="experience-timeline">
-      <div class="exp-item"><div class="exp-dot"></div><div class="exp-date">April 2025 – July 2025</div><h3 class="exp-role">Full Stack Development Intern</h3><div class="exp-company">Dotch Endeavors Pvt. Ltd. · Flexi Leave – Smart Leave Tracking System</div>
-        <ul class="exp-details"><li>Developed UI screens for employee dashboards, leave applications, leave history, admin dashboards and master data management.</li><li>Built PHP and MySQL functionality for authentication, leave requests, approvals, leave balance tracking and employee administration.</li><li>Worked on SQL query optimization, streamlined workflows and responsive user interfaces.</li></ul>
-        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span></div>
-      </div>
-    </div></div>
-  </section>
+  <!-- Screenshot viewer -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project screenshots" hidden>
+    <button class="lb-close" aria-label="Close"><i class="fas fa-xmark"></i></button>
+    <button class="lb-prev" aria-label="Previous screenshot"><i class="fas fa-chevron-left"></i></button>
+    <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+    <button class="lb-next" aria-label="Next screenshot"><i class="fas fa-chevron-right"></i></button>
+  </div>
 
-  <section id="skills" class="container">
-    <div class="section-header"><h2>Technical Skills</h2><div class="underline"></div></div>
-    <div class="skills-grid">
-      <div class="skill-category glass-card p-6"><i class="fas fa-chart-line accent-icon"></i><h3>Data Analysis</h3><div class="tags"><span class="tag">Data Cleaning</span><span class="tag">EDA</span><span class="tag">Data Validation</span><span class="tag">Data Management</span></div></div>
-      <div class="skill-category glass-card p-6"><i class="fas fa-code accent-icon"></i><h3>Programming & Querying</h3><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">MySQL</span></div></div>
-      <div class="skill-category glass-card p-6"><i class="fas fa-chart-bar accent-icon"></i><h3>Reporting & Visualization</h3><div class="tags"><span class="tag">Power BI</span><span class="tag">MS Excel</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span></div></div>
-      <div class="skill-category glass-card p-6"><i class="fas fa-database accent-icon"></i><h3>Databases & Tools</h3><div class="tags"><span class="tag">MongoDB</span><span class="tag">Git</span><span class="tag">VS Code</span><span class="tag">SDLC</span><span class="tag">Agile & Waterfall</span></div></div>
-    </div>
-  </section>
-
-  <section id="projects" class="container">
-    <div class="section-header"><h2>Featured Projects</h2><div class="underline"></div><p class="subtitle">Projects listed in my resume</p></div>
-    <div class="projects-grid">
-      <article class="project-card glass-card"><div class="project-image mock-img-1" style="display:flex;align-items:center;justify-content:center"><i class="fas fa-calendar-check" style="font-size:4rem;color:#38bdf8"></i></div><div class="project-content"><h3>Flexi Leave – Smart Leave Tracking System</h3><div class="tags small"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">MySQL</span></div><p><strong>Overview:</strong> Employee leave management system with employee and admin dashboards, leave requests, approvals, leave history and balance tracking.</p><p><strong>My contribution:</strong> Built UI screens and backend functionality, and worked on SQL query optimization and responsive workflows.</p></div></article>
-      <article class="project-card glass-card"><div class="project-image mock-img-2" style="display:flex;align-items:center;justify-content:center"><i class="fas fa-headset" style="font-size:4rem;color:#6ee7b7"></i></div><div class="project-content"><h3>SOP – Customer Inquiry Handling</h3><div class="tags small"><span class="tag">Java</span><span class="tag">Java Swing</span><span class="tag">JDBC</span><span class="tag">MySQL</span></div><p><strong>Overview:</strong> Customer inquiry management system with registration, login, inquiry submission, department assignment and inquiry status tracking.</p><p><strong>Implementation:</strong> Designed the database schema, integrated JDBC for CRUD operations, and built admin and department panels for Pending, In-Progress and Completed statuses.</p></div></article>
-    </div>
-    <p class="small-note" style="margin-top:1rem">Project code links can be added when the corresponding repositories are available on my GitHub profile.</p>
-  </section>
-
-  <section id="publication" class="container">
-    <div class="section-header"><h2>Publication & Certification</h2><div class="underline"></div></div>
-    <div class="about-grid">
-      <div class="glass-card pub-card"><i class="fas fa-book-open accent-icon" style="font-size:1.5rem"></i><h3 style="margin-top:.8rem">AI-Driven Predictive Auto-Scaling for Efficient Microservices Deployment in Cloud Data Centers using LSTM and Kubernetes HPA</h3><p>Presented at the 5th International Conference on Expert Clouds and Applications (ICOECA 2025).</p></div>
-      <div class="glass-card pub-card"><i class="fas fa-certificate accent-icon" style="font-size:1.5rem"></i><h3 style="margin-top:.8rem">The Joy of Computing Using Python</h3><p>NPTEL certification.</p><div class="tags"><span class="tag">Python</span><span class="tag">Programming Fundamentals</span></div></div>
-    </div>
-  </section>
-
-  <section id="github" class="container">
-    <div class="section-header"><h2>GitHub Projects</h2><div class="underline"></div><p class="subtitle">Public repositories from my GitHub account</p></div>
-    <div id="github-repos" class="github-grid"><div class="glass-card p-6"><p class="subtitle">Loading public repositories…</p></div></div>
-    <p class="small-note" style="margin-top:1rem">If repositories do not load, visit <a class="highlight" href="https://github.com/Veeresh-SB" target="_blank" rel="noopener">github.com/Veeresh-SB</a>.</p>
-  </section>
-
-  <section id="contact" class="container">
-    <div class="contact-card glass-card"><h2>Let's Connect</h2><p class="subtitle">I'm looking for entry-level Data Analyst opportunities where I can contribute analytical and problem-solving skills.</p>
-      <div class="contact-info mt-4"><p><i class="fas fa-envelope accent-icon"></i> <a href="mailto:veereshveereshsb564@gmail.com">veereshveereshsb564@gmail.com</a></p><p><i class="fas fa-phone accent-icon"></i> <a href="tel:+919108725877">+91 9108725877</a></p><p><i class="fas fa-map-marker-alt accent-icon"></i> Bengaluru, Karnataka, India</p></div>
-      <div class="social-links mt-4"><a href="https://github.com/Veeresh-SB" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/veeresh-bhankapure/" target="_blank" rel="noopener" title="LinkedIn"><i class="fab fa-linkedin"></i></a><a href="mailto:veereshveereshsb564@gmail.com" title="Email"><i class="fas fa-envelope"></i></a></div>
-      <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-primary mt-4">Download Resume</a>
-    </div>
-  </section>
-
-  <footer class="footer"><div class="container text-center" style="padding-top:2rem;padding-bottom:2rem"><p>Designed & developed by <strong>Veeresh Bhankapure</strong></p><p class="tech-stack-footer">Built with HTML, CSS and JavaScript</p></div></footer>
   <script src="script.js"></script>
 </body>
 </html>
