@@ -149,6 +149,8 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; line-height
 .timeline { position: relative; padding-left: 2rem; }
 .timeline::before { content: ''; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(var(--accent), transparent); }
 .timeline-item { position: relative; }
+.timeline-item + .timeline-item { margin-top: 1.5rem; }
+.exp-head + .exp-details { margin-top: 1rem; }
 .timeline-dot { position: absolute; left: calc(-2rem + 1px); top: 2rem; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); box-shadow: 0 0 12px rgba(56,189,248,.6); }
 .exp-head { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: flex-start; }
 .exp-role { font-size: 1.3rem; }
