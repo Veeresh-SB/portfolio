@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
 function initTypedRoles() {
   const roleElement = document.getElementById('typed-roles');
   if (!roleElement) return;
-  const roles = ['Data Analyst', 'SQL & Python Enthusiast', 'Power BI Learner', 'Junior Software Developer', 'IT Support Engineer'];
+  const roles = ['Data Analyst', 'SQL & Python', 'Power BI & Excel'];
   let roleIndex = 0;
   roleElement.textContent = roles[0];
   roleElement.style.transition = 'opacity .18s ease';

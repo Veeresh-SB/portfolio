@@ -1,20 +1,27 @@
-# Veeresh Bhankapure — Portfolio
+# Veeresh Bhankapure — Data Analyst Portfolio
 
-## Run locally
-1. Open this folder in VS Code.
-2. Install the Live Server extension if needed.
-3. Right-click `index.html` and choose **Open with Live Server**.
+MCA graduate (2025) in Bengaluru, India, looking for an entry-level Data Analyst role.
+I work with **SQL, Python (Pandas), Excel and Power BI**.
 
-## Publish with GitHub Pages
-1. Upload the contents of this folder to the root of your public `portfolio` repository.
-2. In GitHub, open **Settings → Pages**.
-3. Choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
-4. Your site should be available at `https://Veeresh-SB.github.io/portfolio/` after deployment.
+**[View the live portfolio](https://veeresh-sb.github.io/portfolio/)** · [Resume](resume.pdf) · [LinkedIn](https://www.linkedin.com/in/veeresh-bhankapure/)
 
-## Files
-- `index.html`: page content
-- `style.css`: design and responsive layout
-- `script.js`: rotating title and public GitHub repositories
-- `resume.pdf`: resume supplied for this portfolio
+## Data projects
 
-The portfolio content is based on the provided resume. Add links to project repositories once they are available.
+| Project | Tools | What I did |
+|---|---|---|
+| Superstore Sales Performance Dashboard | Excel, Power Query, Power BI, DAX, Python | Cleaned 9,994 order lines, built a data model and designed a dashboard to find loss-making sub-categories |
+| E-Commerce Sales & Delivery Analysis | MySQL, SQL, Python | Loaded ~100K Olist orders across 7 tables and analyzed revenue growth, repeat customers and late deliveries |
+| HR Employee Attrition Analysis | Python, Pandas, Matplotlib, Seaborn | Explored 1,470 employee records to identify key attrition drivers |
+
+### Superstore highlights
+
+- Average profit turns negative at discounts of 30% and above.
+- Tables make the biggest loss of any sub-category (−17,725).
+
+![Bar chart of total profit by sub-category: Copiers highest, Tables the biggest loss](images/superstore-subcategory-profit.png)
+
+## About this site
+
+A responsive static site built with HTML, CSS and JavaScript. GitHub Actions deploys it to GitHub Pages on every push to `main`.
+
+To run it locally, open `index.html` in a browser.
