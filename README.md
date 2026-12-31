@@ -7,11 +7,11 @@ I work with **SQL, Python (Pandas), Excel and Power BI**.
 
 ## Data projects
 
-| Project | Tools | What I did |
+| Project | Tools | Summary |
 |---|---|---|
 | [Superstore Sales & Profit Analysis](https://github.com/Veeresh-SB/superstore-sales-analysis) | Python, Pandas, Matplotlib | Analyzed 9,994 order lines to find loss-making products and discount levels |
-| E-Commerce Sales & Delivery Analysis | MySQL, SQL, Python | Loaded ~100K Olist orders across 7 tables and analyzed revenue growth, repeat customers and late deliveries |
-| HR Employee Attrition Analysis | Python, Pandas, Matplotlib, Seaborn | Explored 1,470 employee records to identify key attrition drivers |
+| E-Commerce Sales & Delivery Analysis (in progress) | MySQL, SQL, Python | Using MySQL to study revenue growth, repeat customers and late deliveries in the Olist dataset |
+| HR Employee Attrition Analysis (in progress) | Python, Pandas, Matplotlib, Seaborn | Using Python and Pandas to explore which factors are linked to attrition in the IBM HR dataset |
 
 ### Superstore highlights
 
